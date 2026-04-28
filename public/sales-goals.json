@@ -1,0 +1,106 @@
+{
+  "company": {
+    "companyTarget": 10000000,
+    "stretchTarget": 25000000,
+    "theme": "Office Sales League",
+    "season": "2026 Sales Season",
+    "scoreWeights": {
+      "closedRevenue": 50,
+      "weightedPipeline": 30,
+      "meetings": 10,
+      "quotes": 10
+    }
+  },
+  "people": [
+    {
+      "person": "Chris",
+      "role": "ESCO / Grants / Strategic Projects",
+      "annualTarget": 5000000,
+      "stretchTarget": 11000000,
+      "closedYTD": 700000,
+      "meetingGoalWeekly": 8,
+      "quoteGoalWeekly": 5,
+      "notes": "Transcript: leadership discussed 5M current target for Chris, low case 3.4M lighting, near-term 900K, about 4M HVAC, with 7M lighting + 4M HVAC potential."
+    },
+    {
+      "person": "Bob",
+      "role": "Reps / Garage / Sports / National Accounts",
+      "annualTarget": 10000000,
+      "stretchTarget": 12500000,
+      "closedYTD": 0,
+      "meetingGoalWeekly": 10,
+      "quoteGoalWeekly": 8,
+      "notes": "Transcript: Bob stated between garage and rep business they should hopefully be at least 10M by year-end; target 35 reps; Darden could be close to 500K."
+    },
+    {
+      "person": "Jay",
+      "role": "Solar / Lighting / TEMA / Strategic Accounts",
+      "annualTarget": 5000000,
+      "stretchTarget": 8000000,
+      "closedYTD": 1550000,
+      "meetingGoalWeekly": 8,
+      "quoteGoalWeekly": 6,
+      "notes": "Transcript context: stated target of 5M, about 1.5M to 1.6M achieved, and 7M to 8M strong pipeline."
+    },
+    {
+      "person": "Simran",
+      "role": "Retail / National Accounts / Multi-site",
+      "annualTarget": 2500000,
+      "stretchTarget": 4000000,
+      "closedYTD": 650000,
+      "meetingGoalWeekly": 8,
+      "quoteGoalWeekly": 6,
+      "notes": "Transcript label: Simran said target 2.5M, achieved 650K, remaining 1.4M to 1.8M from fashion, retail, banks/institutions, commercial real estate, and multi-site accounts."
+    },
+    {
+      "person": "Karla",
+      "role": "Co-ops / AEPA / EECBG / Partner Outreach",
+      "annualTarget": 1500000,
+      "stretchTarget": 2500000,
+      "closedYTD": 0,
+      "meetingGoalWeekly": 8,
+      "quoteGoalWeekly": 5,
+      "notes": "Not explicitly stated in transcript. Placeholder target based on active co-op/EECBG pipeline; edit in public/sales-goals.json."
+    },
+    {
+      "person": "Jeremy",
+      "role": "Solar / Storage / Finance / ESA-PPA",
+      "annualTarget": 0,
+      "stretchTarget": 65000000,
+      "closedYTD": 0,
+      "meetingGoalWeekly": 5,
+      "quoteGoalWeekly": 3,
+      "notes": "Transcript: no clean annual goal stated. Huge portfolio opportunities discussed: approx 25M manufacturer portfolio, 35M hospital project, and couple-million Maryland project. Goal marked pending."
+    },
+    {
+      "person": "Inderpreet",
+      "role": "Bids / Awarded Projects / Execution",
+      "annualTarget": 3000000,
+      "stretchTarget": 5000000,
+      "closedYTD": 0,
+      "meetingGoalWeekly": 6,
+      "quoteGoalWeekly": 5,
+      "notes": "Not explicitly stated in transcript. Placeholder target from awarded/won pipeline; edit before company use."
+    },
+    {
+      "person": "Rodrigo",
+      "role": "Turnkey Projects / Audits / Install Coordination",
+      "annualTarget": 750000,
+      "stretchTarget": 1500000,
+      "closedYTD": 0,
+      "meetingGoalWeekly": 5,
+      "quoteGoalWeekly": 4,
+      "notes": "Not explicitly stated in transcript. Placeholder based on active pipeline; edit before company use."
+    },
+    {
+      "person": "Sidharth",
+      "role": "E3 / Texas ISD / Grant Pipeline",
+      "annualTarget": 1500000,
+      "stretchTarget": 2500000,
+      "closedYTD": 0,
+      "meetingGoalWeekly": 6,
+      "quoteGoalWeekly": 4,
+      "notes": "Not explicitly stated in transcript. Placeholder based on active grant/ISD pipeline; edit before company use."
+    }
+  ]
+}
